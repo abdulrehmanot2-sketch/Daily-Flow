@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DailyFlow | Personal Task Manager</title>
+
+<link rel="stylesheet" href="css/DailyFlow.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <header class="header">
+            <div class="brand">Daily<span>Flow.</span></div>
+            <div class="status">YOUR PERSONAL SPACE</div>
+        </header>
+
+        <section class="welcome">
+            <p class="date" id="currentDate"></p>
+
+            <h1>Make today<br>count<span>.</span></h1>
+
+            <p class="subtitle">
+                A little progress every day adds up to big results.
+            </p>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <span>Total Tasks</span>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Completed</span>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Remaining</span>
+                <h2 id="remainingTasks">0</h2>
+            </div>
+
+        </section>
+
+        <section class="task-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Tasks</h2>
+                    <p>Keep your priorities in focus.</p>
+                </div>
+
+                <span class="task-label">MY LIST</span>
+            </div>
+
+            <form id="taskForm" class="task-form">
+
+                <input
+                    type="text"
+                    id="text"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                    maxlength="100"
+                >
+
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+
+            </form>
+
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span>Daily Progress</span>
+                    <span id="progressText">0%</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar"></div>
+                </div>
+            </div>
+
+            <ul id="result"></ul>
+
+        </section>
+
+        <footer>
+            <p>Designed with care. Built for better days.</p>
+            <span>DAILYFLOW © 2026</span>
+        </footer>
+
+    </main>
+
+    <script src="js/DailyFlow.js"></script>
+
+</body>
+</html>
